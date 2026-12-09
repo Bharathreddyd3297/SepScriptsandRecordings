@@ -1,0 +1,179 @@
+dal, maggie, clothes, shirts, pants, shoes, tamarind, soaps, 
+lotions, Stationer, books, pens, poojaitems, pencils, cabels, blue and red cable,
+lights, 
+
+
+grocery:
+    - dal
+    - tamarind
+    - sugar
+    - maggie
+
+clothes:
+    grandmother:
+    men:
+        - shirts
+        - tshirts
+        - jeans
+        - shoes
+    women:
+        - kurthis
+        - shirts
+        - tshirts
+        - jeans
+        - shoes
+beauty:
+    - soaps
+    - lotions
+---
+electrical shop:
+lights:
+    - tubelight
+    - led lights
+wires:
+    - red wires
+    - blue wires
+
+employee details:
+    name: Bharath
+    Location: Hyderabad
+    profession: Trainer
+    Age: 37
+
+
+key: value
+
+name: Bharath
+Location: Hyderabad
+profession: Trainer
+Age: 37
+
+# this is a single line comment
+
+String:
+name: "Azure Devops"
+
+
+Number:
+age: 40
+
+Boolean:
+
+true or False
+
+enable_publicIP: true
+
+
+List:
+
+fruits:
+    - mango
+    - banana
+    - apple
+
+fruits: [mango, apple, banana]
+
+
+student:
+    name: Ram
+    Course: Devops
+
+
+employee:
+    - name: John
+      role:Devops Engineer
+      experience: 5
+        - 1: ibm
+        - 2: tcs
+    - name: David
+      role: System Admin
+      experience: 4
+
+
+Literal block:
+
+person infomration: |
+    this is Bharath 
+        he is from Hyderabad
+    he speaks Telugu , english and hindi
+
+
+scripts: | 
+    echo: "stating build"
+    echo: "running tests"
+    echo: "Build completed"
+
+==============================
+Triggers
+variables
+Stages
+Jobs
+Steps
+Tasks
+Conditions
+
+Stages: 
+    Stage: Build Stage
+    Jobs:
+        job: Restore
+            steps: Restore 
+                -task1
+                -task2
+                -task3
+
+
+
+
+    Stage: Release Stage
+
+
+    Stage: Infra deployment in dev
+
+    Stage: Infra deployment in qa
+
+    Stage: Infra deployment in Prod
+
+
+
+variables:
+
+environment: dev
+application: Amex
+
+
+steps:
+    - script: |
+        echo: Application: $(application)
+        echo: environment: $(environment)
+
+
+dependsOn: BuildStage
+
+
+
+
+
+
+c:\agent\_work\
+
+1\--> this is your working directory--> $(pipeline.workspace)
+s\--> your repo code--> $(Build.sourceDirectory)
+a\--> artifact--> $(Build.artifactStagingDirectory)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "========== Running pipleine test =========="
+cat index.html | grep "creditcard"
+echo "script finished successfully"
