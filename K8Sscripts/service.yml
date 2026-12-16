@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-service
+spec:
+  selector:
+    app: nginx
+  ports:
+    - port: 80
+  type: NodePort #ClusterIP # LoadBalancer # NodePort
+ 
+
+
+
+
+
+
+
+# kubectl expose deployment nginx-deployment --type=NodePort --port=80
