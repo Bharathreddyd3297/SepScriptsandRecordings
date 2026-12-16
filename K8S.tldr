@@ -5837,9 +5837,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 18.20249821323,
-			"y": -15939.898691381273,
-			"z": 0.7551757834295709,
+			"x": -564.6375412443313,
+			"y": -2527.1855020381745,
+			"z": 0.42187248983844694,
 			"meta": {},
 			"id": "camera:page:page",
 			"typeName": "camera"
@@ -10465,6 +10465,72 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 2040.2326925818081,
+			"y": 3116.293933456024,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:IGjgD3MqCbxiEM3pgIO2K",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "l",
+				"w": 364.8932189941406,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "K8S—> 1.37—> "
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "apiVersion—> V1/v2"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Pods—> application"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "bAU0VE",
+			"typeName": "shape"
+		},
+		{
 			"x": -969.1997806414154,
 			"y": 12367.528564252594,
 			"rotation": 0,
@@ -10791,10 +10857,10 @@
 			"typeName": "shape"
 		},
 		{
-			"editingShapeId": "shape:t98K50rfnbwqTRn3-6v2v",
+			"editingShapeId": "shape:IGjgD3MqCbxiEM3pgIO2K",
 			"croppingShapeId": null,
 			"selectedShapeIds": [
-				"shape:t98K50rfnbwqTRn3-6v2v"
+				"shape:IGjgD3MqCbxiEM3pgIO2K"
 			],
 			"hoveredShapeId": null,
 			"erasingShapeIds": [],
@@ -20151,6 +20217,108 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1665.0278619727947,
+			"y": 16034.102365182818,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:xh8EuZgbcJyOuVFyTGFKs",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "l",
+				"w": 517.0286254882812,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "v1"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "apps/v1"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "batch/v1"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "networking.k8s.i.v1"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "rbac.authorization.k8s..io/v1"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "storage.k8s.io/v1"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "bATw1j",
+			"typeName": "shape"
+		},
+		{
 			"x": 1485.571223286932,
 			"y": 10286.59385363047,
 			"rotation": 0,
@@ -25104,8 +25272,8 @@
 			"screenBounds": {
 				"x": 0,
 				"y": 0,
-				"w": 1524,
-				"h": 937
+				"w": 1204.1666259765625,
+				"h": 581.6666259765625
 			},
 			"insets": [
 				false,
@@ -25120,9 +25288,9 @@
 			"isChatting": false,
 			"highlightedUserIds": [],
 			"isFocused": true,
-			"devicePixelRatio": 1,
+			"devicePixelRatio": 1.2000000476837158,
 			"isCoarsePointer": false,
-			"isHoveringCanvas": true,
+			"isHoveringCanvas": false,
 			"openMenus": [],
 			"isChangingStyle": false,
 			"isReadonly": false,

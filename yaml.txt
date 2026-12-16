@@ -13,7 +13,9 @@ clothes:
     grandmother:
     men:
         - shirts
+          yellowshirt
         - tshirts
+          yellowtshirt
         - jeans
         - shoes
     women:
