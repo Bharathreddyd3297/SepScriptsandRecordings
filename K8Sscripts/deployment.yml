@@ -12,8 +12,6 @@ spec:
       containers:
       - name: nginx
         image: nginx
-      - name: apache
-        image: httpd
   selector:
       matchLabels:
         app: nginx
