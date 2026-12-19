@@ -150,32 +150,3 @@ steps:
 
 
 dependsOn: BuildStage
-
-
-
-
-
-
-c:\agent\_work\
-
-1\--> this is your working directory--> $(pipeline.workspace)
-s\--> your repo code--> $(Build.sourceDirectory)
-a\--> artifact--> $(Build.artifactStagingDirectory)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
