@@ -1,0 +1,32 @@
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: apache-hpa
+  namespace: hpa-demo
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: apache
+  minReplicas: 1
+  maxReplicas: 10
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 50
+  behavior:
+    scaleUp:
+      stabilizationWindowsSeconds: 0
+      policies:
+        - type: pods
+          value: 4
+          periodSeconds: 15
+    scaleDown:
+        stabilizationWindowsSeconds: 0
+        policies:
+          - type: percent
+            value: 50
+            periodSeconds: 30
