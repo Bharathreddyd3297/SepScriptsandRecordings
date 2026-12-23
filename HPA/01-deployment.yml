@@ -18,7 +18,7 @@ spec:
       containers:
         - name: apache
           image: registry.k8s.io/hpa-example
-          port:
+          ports:
             - containerPort: 80
           resources:
             requests:
