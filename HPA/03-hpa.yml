@@ -21,12 +21,12 @@ spec:
     scaleUp:
       stabilizationWindowSeconds: 0
       policies:
-        - type: pods
+        - type: Pods
           value: 4
           periodSeconds: 15
     scaleDown:
         stabilizationWindowSeconds: 0
         policies:
-          - type: percent
+          - type: Percent
             value: 50
             periodSeconds: 30
