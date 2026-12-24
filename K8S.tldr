@@ -7474,7 +7474,7 @@
 		},
 		{
 			"x": 488.4526305971354,
-			"y": -32519.87308208938,
+			"y": -33166.571596450754,
 			"z": 0.6442981402567385,
 			"meta": {},
 			"id": "camera:page:page",
@@ -13778,10 +13778,10 @@
 			"typeName": "shape"
 		},
 		{
-			"editingShapeId": "shape:CrSVqvgXm75lG8LEMvc03",
+			"editingShapeId": "shape:LdmjF19YKnv6gnQGJ3SJl",
 			"croppingShapeId": null,
 			"selectedShapeIds": [
-				"shape:CrSVqvgXm75lG8LEMvc03"
+				"shape:LdmjF19YKnv6gnQGJ3SJl"
 			],
 			"hoveredShapeId": null,
 			"erasingShapeIds": [],
@@ -23686,6 +23686,84 @@
 			"typeName": "shape"
 		},
 		{
+			"x": -12.725032854880453,
+			"y": 33461.769270658246,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:LdmjF19YKnv6gnQGJ3SJl",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "l",
+				"w": 129.2421875,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "prasad"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "priya"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "adi"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "mohan"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "bDCmbI",
+			"typeName": "shape"
+		},
+		{
 			"x": 446.58994839563945,
 			"y": 16469.57669321474,
 			"rotation": 0,
@@ -32068,7 +32146,7 @@
 				"x": 0,
 				"y": 0,
 				"w": 1323.333251953125,
-				"h": 765
+				"h": 627.5
 			},
 			"insets": [
 				false,

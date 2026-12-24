@@ -2653,7 +2653,7 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 14177.168184371933,
+			"x": 12737.168184371933,
 			"y": -3434.2795361585586,
 			"z": 0.05,
 			"meta": {},
@@ -5636,7 +5636,7 @@
 			"editingShapeId": null,
 			"croppingShapeId": null,
 			"selectedShapeIds": [],
-			"hoveredShapeId": "shape:AkevEJYxW5Qlf_NAByxBa",
+			"hoveredShapeId": null,
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
 			"focusedGroupId": null,
@@ -13372,7 +13372,7 @@
 			"screenBounds": {
 				"x": 0,
 				"y": 0,
-				"w": 1643,
+				"w": 1499,
 				"h": 937
 			},
 			"insets": [
@@ -13390,7 +13390,7 @@
 			"isFocused": true,
 			"devicePixelRatio": 1,
 			"isCoarsePointer": false,
-			"isHoveringCanvas": true,
+			"isHoveringCanvas": null,
 			"openMenus": [],
 			"isChangingStyle": false,
 			"isReadonly": false,
